@@ -2,7 +2,7 @@
 #define RGB_H
 
 #include <Arduino.h>
-#include "Adafruit_NeoPixel.h"
+#include <Adafruit_NeoPixel.h>  // bibliothèque Adafruit NeoPixel installée dans l'IDE
 #include "Balance.h"
 #include "Communication.h"
 #include "mode.h"
