@@ -65,4 +65,5 @@ Commandes :
 - Epuration et refonte : code modulaire, dépouillé des fonctions inutiles, comportement d'équilibre strictement conservé.
 - Réorganisation en modules (IMU, équilibre, moteurs, capteurs, communication).
 
-## FUTURES AJOUTS
+## FUTURS AJOUTS
+- Le robot, couché sur le dos, doit se mettre debout tout seul après un simple ordre, puis repasser en mode équilibre, sans intervention mécanique.
