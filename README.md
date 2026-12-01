@@ -20,7 +20,7 @@ git clone https://github.com/0xYann76/sae3-2.git
  
 Ou sur la page GitHub du dépôt : bouton vert **Code** → **Download ZIP**, puis décompresser.
  
-**Important :** l'IDE Arduino exige que le fichier `Tumbller.ino` soit dans un dossier qui s'appelle exactement `Tumbller`. Le zip de GitHub se décompresse dans un dossier nommé par exemple `<depot>-main` : si `Tumbller.ino` se trouve directement dans ce dossier, renomme-le en `Tumbller`.
+**Important :** l'IDE Arduino exige que le fichier `Tumbller.ino` soit dans un dossier qui s'appelle exactement `Tumbller`. Il est donc impératif de ne pas modifier le nom du dossier.
  
 ### 2. Installer la bibliothèque Adafruit NeoPixel
  
