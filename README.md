@@ -43,8 +43,8 @@ C'est la seule bibliothèque à installer :
  
 Cliquer sur **Vérifier** (✓).
  
-Des avertissements (`warning`) venant de `I2Cdev.cpp` s'affichent. **Ils sont normaux** et n'empêchent pas la compilation. La compilation a réussi quand l'IDE affiche « Le croquis utilise … octets ».
- 
+Des avertissements (`warning`) venant de `I2Cdev.cpp` s'affichent. **Ils sont normaux** et n'empêchent pas la compilation. 
+
 ### 6. Téléverser
  
 Cliquer sur **Téléverser** (→). L'IDE affiche « Téléversement terminé » à la fin.
