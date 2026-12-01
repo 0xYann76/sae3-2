@@ -15,8 +15,7 @@ Version épurée et réorganisée en modules du programme du robot Elegoo Tumbll
 Avec Git :
  
 ```
-git clone https://github.com/<utilisateur>/<depot>.git
-```
+git clone [https://github.com/<utilisateur>/<depot>.git]
  
 Ou sur la page GitHub du dépôt : bouton vert **Code** → **Download ZIP**, puis décompresser.
  
