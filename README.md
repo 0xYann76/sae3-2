@@ -68,3 +68,6 @@ Commandes :
 ## FUTURS AJOUTS
 - Le robot, couché sur le dos, doit se mettre debout tout seul après un simple ordre, puis repasser en mode équilibre, sans intervention mécanique.
 - coopération maître/suiveur
+
+## RELEASE
+Jalon 1 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_1_v1
