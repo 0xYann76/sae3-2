@@ -67,3 +67,4 @@ Commandes :
 
 ## FUTURS AJOUTS
 - Le robot, couché sur le dos, doit se mettre debout tout seul après un simple ordre, puis repasser en mode équilibre, sans intervention mécanique.
+- coopération maître/suiveur
