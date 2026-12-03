@@ -70,5 +70,5 @@ Commandes :
 - coopération maître/suiveur
 
 ## RELEASE
-Jalon 1 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_1_v1
+Jalon 1 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_1_v1 \
 Jalon 2 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_2_v1
