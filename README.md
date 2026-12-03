@@ -69,6 +69,6 @@ Commandes :
 ## FUTURS AJOUTS
 - coopération maître/suiveur
 
-## RELEASE
+## RELEASES
 Jalon 1 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_1_v1 \
 Jalon 2 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_2_v1
