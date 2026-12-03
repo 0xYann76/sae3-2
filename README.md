@@ -64,10 +64,11 @@ Commandes :
 - Localisation de l'ISR de 5 ms dans le fichier Balance.cpp anciennement BalanceCar.h
 - Epuration et refonte : code modulaire, dépouillé des fonctions inutiles, comportement d'équilibre strictement conservé.
 - Réorganisation en modules (IMU, équilibre, moteurs, capteurs, communication).
+- Le robot, couché sur le dos, doit se mettre debout tout seul après un simple ordre, puis repasser en mode équilibre, sans intervention mécanique.
 
 ## FUTURS AJOUTS
-- Le robot, couché sur le dos, doit se mettre debout tout seul après un simple ordre, puis repasser en mode équilibre, sans intervention mécanique.
 - coopération maître/suiveur
 
 ## RELEASE
 Jalon 1 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_1_v1
+Jalon 2 : https://github.com/0xYann76/sae3-2/releases/tag/jalon_2_v1
